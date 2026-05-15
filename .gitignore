@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Runtime data (large checkpoint / cache files)
+data/
+
+# IDE
+.vscode/
+.idea/
